@@ -424,3 +424,18 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# PowerShell secrets, credentials, and environment files
+.env
+*.env
+*secret*
+*credential*
+*.clixml
+*.key
+*.pem
+
+# PowerShell transcripts and Pester output
+transcript*.txt
+TestResults/
+testResults*.xml
+coverage*.xml
